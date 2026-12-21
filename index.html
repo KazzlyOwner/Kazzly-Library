@@ -8,10 +8,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kazzly Library</title>
 <style>
-:root{--bg:#050203;--card:#150808;--tx:#fbeeee;--mut:#b89a9a;--or:#ff2a2a;--or2:#ff7a6b;--bd:#5a1c1c;--glow:0 0 8px rgba(255,42,42,.7),0 0 22px rgba(255,42,42,.35);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#000;--card:#121212;--tx:#fff;--mut:#aaa;--or:#e53935;--or2:#ef5350;--bd:#2a2a2a;--glow:0 2px 6px rgba(0,0,0,.6);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:linear-gradient(180deg,#6b0b0b 0,#2c0707 40%,#050203 85%) fixed;background-color:#050203;color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+body{margin:0;background:#000;color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 header{position:relative;padding:22px 16px 26px;text-align:center;border-bottom:1px solid var(--or);box-shadow:0 4px 24px rgba(255,42,42,.25)}
 h1{margin:0 0 14px;font-size:clamp(26px,5vw,38px);letter-spacing:1px;color:#fff;text-shadow:0 0 6px #fff,0 0 14px var(--or),0 0 34px var(--or)}
 .search{max-width:900px;margin:0 auto;width:100%;display:block;padding:15px 22px;border-radius:999px;border:1.5px solid var(--or);font-size:17px;outline:none;background:#0d0606;color:var(--tx);box-shadow:var(--glow)}
@@ -86,9 +86,8 @@ main>p.mut{animation:fade .3s both}
 .bar b{font-size:19px;letter-spacing:.5px;color:#fff;text-shadow:0 0 6px #fff,0 0 14px var(--or),0 0 26px var(--or)}
 header{border-bottom:0;box-shadow:none;padding-top:26px}
 h1{font-size:clamp(22px,4.6vw,34px)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:19;background:rgba(20,6,6,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 12% 18%,rgba(255,42,42,.22),transparent 38%),radial-gradient(circle at 88% 62%,rgba(255,90,40,.16),transparent 42%),radial-gradient(circle at 30% 95%,rgba(255,60,60,.12),transparent 40%)}
-.bar,.item,.tile,.box,.stats,.search,.tab,.pp>div,.ar{background:rgba(255,255,255,.055);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 8px 28px rgba(0,0,0,.35)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:19;background:rgba(20,6,6,.55);}
+.bar,.item,.tile,.box,.stats,.search,.tab,.pp>div,.ar{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 8px 28px rgba(0,0,0,.35)}
 .bar{background:rgba(255,255,255,.075)}
 .tab.on{background:rgba(255,42,42,.85);color:#1a0303;border-color:rgba(255,255,255,.35);box-shadow:var(--glow)}
 .tab{color:#fff}
@@ -101,7 +100,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 @keyframes pulse{0%,100%{transform:rotate(-3deg) scale(1)}50%{transform:rotate(-3deg) scale(1.08)}}
 #spi{max-width:420px;display:block;margin:12px auto 0;text-align:center}
 .lg{width:32px;height:32px;border-radius:9px;object-fit:cover;margin-right:10px;filter:drop-shadow(0 0 6px rgba(255,42,42,.7))}
-.gc{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 18px;border-radius:16px;margin-bottom:18px;background:rgba(255,255,255,.055);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid rgba(255,255,255,.16);border-left:3px solid var(--or);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 8px 28px rgba(0,0,0,.35);animation:rise .4s cubic-bezier(.2,.8,.2,1) both}
+.gc{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:16px 18px;border-radius:16px;margin-bottom:18px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);border-left:3px solid var(--or);box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 8px 28px rgba(0,0,0,.35);animation:rise .4s cubic-bezier(.2,.8,.2,1) both}
 .gc>div{flex:1 1 260px;min-width:0}.gc b{font-size:16px}.gc .btn{flex:none}
 .mt{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;overflow-y:auto;background:radial-gradient(circle at 50% 0,rgba(120,8,8,.92),rgba(0,0,0,.95) 70%);animation:fade .3s both}
 .mt canvas{position:fixed;inset:0;pointer-events:none}
@@ -123,13 +122,33 @@ header{padding:18px 12px 20px}
 .btn,.tab{min-height:44px}
 .tile{width:104px}
 .dl1{display:none}
-.dlf{display:block;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(10,3,3,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--or)}
+.dlf{display:block;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(10,3,3,.88);border-top:1px solid var(--or)}
 .dlf .btn{width:100%;font-size:17px}
 .det>.box,.det>div{animation:none}
 .sh img{height:180px}
 .ver{flex-wrap:wrap}
 .box{padding:14px}
 }
+/* Estilo sólido (Material): fondo negro, botones rojos */
+header{box-shadow:none}
+h1,.bar b,.rh h3,.st,a.back,.pick span.on,.mb h2,.mg{text-shadow:none}
+.lg{filter:none}
+body::before{background:#000}
+.bar,.item,.tile,.box,.stats,.pp>div,.gc,.mb,.search,.ar{background:var(--card);border:1px solid var(--bd);box-shadow:var(--glow)}
+.gc{border-left:3px solid var(--or)}
+.item:hover,.tile:hover{border-color:var(--or);box-shadow:var(--glow)}
+.search:focus{border-color:var(--or);box-shadow:var(--glow)}
+.btn,.btn.o,.tab.on,.menu,.ar,.inf,.mx,.sh button{background:var(--or);color:#fff;border:0}
+.btn:hover{background:var(--or2)}
+.tab{background:var(--card);color:#fff;border:1px solid var(--bd);box-shadow:none}
+.tab.on{background:var(--or);border-color:var(--or)}
+.tag{background:var(--card)}
+.ic{background:var(--or);box-shadow:none}
+img.ic{background:#000}
+.drawer,.dlf{background:#000;border-color:var(--bd);box-shadow:none}
+input,textarea{background:var(--card)}
+.ver:hover{background:#1c1c1c}
+.mt{background:#000}
 </style>
 </head>
 <body>
