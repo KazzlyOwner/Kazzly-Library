@@ -47,6 +47,10 @@ jobs:
           distribution: temurin
           java-version: 17
       - run: |
+          mkdir -p android-app/www
+          cp index.html apps.js mant.js sol.svg manifest.webmanifest sw.js android-app/www/
+          cp -r icons android-app/www/
+      - run: |
           npm install
           npx cap add android
           npx cap sync android
