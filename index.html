@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#050203">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Kazzly Library</title>
 <style>
 :root{--bg:#000;--card:#121212;--tx:#fff;--mut:#aaa;--or:#e53935;--or2:#ef5350;--bd:#2a2a2a;--glow:0 2px 6px rgba(0,0,0,.6);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -149,6 +149,11 @@ img.ic{background:#000}
 input,textarea{background:var(--card)}
 .ver:hover{background:#1c1c1c}
 .mt{background:#000}
+/* Comportamiento de app móvil (WebView) */
+html{width:100%;max-width:100%;overflow-x:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{width:100%;max-width:100%;overflow-x:clip;overscroll-behavior:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-height:100vh;min-height:100dvh}
+main{width:100%}
+img,video,svg{max-width:100%}
 </style>
 </head>
 <body>
